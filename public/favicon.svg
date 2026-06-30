@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ef4444;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect width="32" height="32" rx="7" fill="url(#grad)"/>
+  <!-- Dumbbell icon -->
+  <!-- Left weight plate -->
+  <rect x="3" y="11" width="4" height="10" rx="1.5" fill="white"/>
+  <!-- Right weight plate -->
+  <rect x="25" y="11" width="4" height="10" rx="1.5" fill="white"/>
+  <!-- Left handle connector -->
+  <rect x="7" y="14" width="4" height="4" rx="1" fill="white"/>
+  <!-- Bar -->
+  <rect x="11" y="15" width="10" height="2" rx="1" fill="white"/>
+  <!-- Right handle connector -->
+  <rect x="21" y="14" width="4" height="4" rx="1" fill="white"/>
+</svg>

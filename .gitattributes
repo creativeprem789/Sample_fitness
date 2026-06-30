@@ -1,0 +1,11 @@
+# Normalize line endings for cross-platform compatibility
+* text=auto eol=lf
+
+# Force binary for images (no line ending conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.svg text eol=lf
